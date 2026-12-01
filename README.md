@@ -1,41 +1,54 @@
 # Hi, I'm Aaron Galetta
 
 I'm a master's student in **Bioengineering for Innovation in Medicine**
-(Neurotechnologies track) at the University of Modena and Reggio Emilia
-(UNIMORE). I earned my bachelor's degree in Medical Systems Engineering
-at Politecnico di Bari. My interests include neural interfaces,
-neuroprosthetics, and biomedical data analysis.
+(Neurotechnologies track) at **UNIMORE**. I earned my bachelor's degree in
+**Medical Systems Engineering** from **Politecnico di Bari**. I'm interested
+in neural interfaces, neuroprosthetics, and biomedical data analysis.
 
-## Featured Projects
+[LinkedIn](https://www.linkedin.com/in/aaron-galetta) · [Email](mailto:aarongaletta@gmail.com)
 
-- **Peripheral Blood Cell Classification (PBC / BloodMNIST)** · Used PyTorch
-  to classify eight cell types from microscopy images in the original PBC
-  dataset underlying BloodMNIST. Compared a CNN and a Vision Transformer
-  trained from scratch with ImageNet-pretrained ResNet-50 and ViT-B/16
-  models. Used stratified 4-fold cross-validation and a separate 20% test
-  set. The fine-tuned ViT-B/16 achieved the highest mean test accuracy
-  (**99.08%**, averaged across the four fold models).
-- **[Eye Tracking for ASD Classification](https://github.com/aarongaletta/asd-eye-tracking-thesis)** ·
-  Bachelor's thesis project using eye-tracking recordings from 59
-  participants. Compared an MLP baseline with a bidirectional LSTM to
-  investigate whether temporal gaze patterns help distinguish participants
-  with autism spectrum disorder from typically developing participants.
-- **Artificial Neuron Circuit Simulation** · Simulated and modified
-  LTspice circuits to model exponentially decaying synaptic currents.
-- **Eye-Tracking Data Analysis with Pupil Neon** · Collected gaze data
-  with the Pupil Neon eye tracker and assessed the structure and quality
-  of the recordings.
+## Selected Projects
 
-## Skills and Tools
+### [Eye Tracking for ASD Classification](https://github.com/aarongaletta/asd-eye-tracking-thesis)
 
-- **Programming and numerical computing** · Python, MATLAB, Java
-- **Machine learning and data analysis** · PyTorch, TensorFlow/Keras,
-  scikit-learn, pandas, NumPy, Matplotlib
-- **Simulation and design** · LTspice, Simulink, SolidWorks
-- **Areas of interest** · Eye tracking, biosignal processing, feature
-  extraction, computational neuroscience
+For my bachelor's thesis, I analyzed eye-tracking recordings from
+**59 participants** and compared an MLP with a bidirectional LSTM. I studied
+whether temporal gaze patterns could help distinguish participants with
+autism spectrum disorder from typically developing participants.
 
-## Contact
+### Peripheral Blood Cell Classification
 
-[LinkedIn](https://www.linkedin.com/in/aaron-galetta) ·
-[Email](mailto:aarongaletta@gmail.com)
+I compared **four deep learning models** in PyTorch to classify eight cell
+types from microscopy images in the original PBC dataset underlying
+BloodMNIST. The comparison included a CNN and a Vision Transformer trained
+from scratch, plus ImageNet-pretrained ResNet-50 and ViT-B/16 models.
+I used stratified 4-fold cross-validation and a separate 20% test set.
+The fine-tuned ViT-B/16 achieved the highest mean test accuracy
+(**99.08%** across the four fold models).
+
+### Artificial Neuron Circuit Simulation
+
+I simulated and modified circuits in **LTspice** to model exponentially
+decaying synaptic currents.
+
+### Eye-Tracking Data Analysis with Pupil Neon
+
+I collected gaze data with the **Pupil Neon** eye tracker and assessed the
+structure and quality of the recordings.
+
+## Technical Skills
+
+**Programming & Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-263238?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-263238?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-263238?style=flat&logo=tensorflow&logoColor=white)
+
+Java · Keras · scikit-learn · pandas · NumPy · Matplotlib
+
+**Numerical Computing, Simulation & Design**
+
+![MATLAB](https://img.shields.io/badge/MATLAB-263238?style=flat)
+![Simulink](https://img.shields.io/badge/Simulink-263238?style=flat)
+![LTspice](https://img.shields.io/badge/LTspice-263238?style=flat)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-263238?style=flat)
