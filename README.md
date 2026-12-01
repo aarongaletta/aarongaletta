@@ -16,7 +16,7 @@ For my bachelor's thesis, I analyzed eye-tracking recordings from
 whether temporal gaze patterns could help distinguish participants with
 autism spectrum disorder from typically developing participants.
 
-### Peripheral Blood Cell Classification
+### [Peripheral Blood Cell Classification](https://github.com/aarongaletta/bloodcells-cnn-vs-vit)
 
 I compared **four deep learning models** in PyTorch to classify eight cell
 types from microscopy images in the original PBC dataset underlying
