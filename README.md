@@ -1,19 +1,41 @@
-### Hi there, I'm Aaron Galetta 
+# Hi, I'm Aaron Galetta
 
-I am a Biomedical Systems Engineer currently pursuing a Master's degree in Bioengineering for Innovation in Medicine (Neurotechnologies track) at UNIMORE. I am highly interested in neuroprosthetics, neural interfaces, and biomedical data analysis.
+I'm a master's student in **Bioengineering for Innovation in Medicine**
+(Neurotechnologies track) at the University of Modena and Reggio Emilia
+(UNIMORE). I earned my bachelor's degree in Medical Systems Engineering
+at Politecnico di Bari. My interests include neural interfaces,
+neuroprosthetics, and biomedical data analysis.
 
-####  Tech Stack & Tools
-- **Programming Languages:** Python, MATLAB, Java
-- **Machine & Deep Learning:** TensorFlow/Keras, PyTorch, scikit-learn, Pandas, NumPy, Matplotlib
-- **Hardware & Simulation:** LTspice, Simulink, SolidWorks
-- **Domains:** Eye Tracking Technologies, Biosignal Processing, Feature Extraction, Computational Neuroscience
+## Featured Projects
 
-####  Featured Projects
-- **Eye Tracking for ASD Evaluation:** Developed a Python-based analysis workflow analyzing a 52-pediatric-patient dataset. Implemented and compared MLP and Bidirectional LSTM models in TensorFlow/Keras to support Autism Spectrum Disorder diagnosis.
-- **BloodMNIST Classification:** Comparative deep learning analysis using ResNet18 and ViT-B/16 architectures with PyTorch and 5-fold cross-validation.
-- **Artificial Neuron Simulation:** Simulated and modified circuit designs in LTspice to generate exponentially decaying synaptic currents.
-- **Gaze Data Analysis with Pupil Neon:** Conducted experimental data acquisition and structural quality analysis using the Pupil Neon eye tracking device.
+- **Peripheral Blood Cell Classification (PBC / BloodMNIST)** · Used PyTorch
+  to classify eight cell types from microscopy images in the original PBC
+  dataset underlying BloodMNIST. Compared a CNN and a Vision Transformer
+  trained from scratch with ImageNet-pretrained ResNet-50 and ViT-B/16
+  models. Used stratified 4-fold cross-validation and a separate 20% test
+  set. The fine-tuned ViT-B/16 achieved the highest mean test accuracy
+  (**99.08%**, averaged across the four fold models).
+- **[Eye Tracking for ASD Classification](https://github.com/aarongaletta/asd-eye-tracking-thesis)** ·
+  Bachelor's thesis project using eye-tracking recordings from 59
+  participants. Compared an MLP baseline with a bidirectional LSTM to
+  investigate whether temporal gaze patterns help distinguish participants
+  with autism spectrum disorder from typically developing participants.
+- **Artificial Neuron Circuit Simulation** · Simulated and modified
+  LTspice circuits to model exponentially decaying synaptic currents.
+- **Eye-Tracking Data Analysis with Pupil Neon** · Collected gaze data
+  with the Pupil Neon eye tracker and assessed the structure and quality
+  of the recordings.
 
-####  How to reach me
-- [LinkedIn](https://www.linkedin.com/in/aaron-galetta)
-- **Email:** aarongaletta@gmail.com
+## Skills and Tools
+
+- **Programming and numerical computing** · Python, MATLAB, Java
+- **Machine learning and data analysis** · PyTorch, TensorFlow/Keras,
+  scikit-learn, pandas, NumPy, Matplotlib
+- **Simulation and design** · LTspice, Simulink, SolidWorks
+- **Areas of interest** · Eye tracking, biosignal processing, feature
+  extraction, computational neuroscience
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/aaron-galetta) ·
+[Email](mailto:aarongaletta@gmail.com)
